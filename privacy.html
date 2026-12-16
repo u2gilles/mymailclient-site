@@ -10,7 +10,7 @@
 <main>
 <p><a href="./">← myMailClient</a></p>
 <h1>Règles de confidentialité</h1>
-<p class="lead">Dernière mise à jour : 16 novembre 2026 (contacts). <a href="#en">English version below</a>.</p>
+<p class="lead">Dernière mise à jour : 16 décembre 2026 (statistiques anonymes). <a href="#en">English version below</a>.</p>
 
 <h2>En bref</h2>
 <p>myMailClient est une application installée sur votre ordinateur. Elle échange directement avec les serveurs de votre messagerie. L'auteur de l'application n'a aucun serveur qui reçoit vos données : il ne voit ni vos e-mails, ni vos adresses, ni vos mots de passe.</p>
@@ -27,17 +27,21 @@
 <ul>
 <li>l'accès à vos e-mails Gmail (<code>https://mail.google.com/</code>), pour les lire, les classer, les supprimer et envoyer ceux que vous écrivez, à votre demande ;</li>
 <li>votre adresse e-mail et votre nom (<code>userinfo.email</code>, <code>userinfo.profile</code>), pour identifier le compte ajouté ;</li>
-<li>seulement si vous le demandez dans les réglages : la lecture de vos contacts (<code>contacts.readonly</code>, <code>contacts.other.readonly</code>), pour proposer leurs noms et leurs adresses quand vous tapez un destinataire. L'application ne modifie pas vos contacts. Ils sont gardés sur votre ordinateur, et effacés dès que vous choisissez de ne plus les utiliser.</li>
+<li>seulement si vous l'acceptez, compte par compte (en cochant les cases des contacts sur la page de Google, quand vous ajoutez le compte ou quand vous le connectez dans la page Contacts) : la lecture de vos contacts et des « autres contacts » retenus par Google (<code>contacts</code>, <code>contacts.other.readonly</code>), pour les afficher dans la page Contacts et proposer leurs noms et leurs adresses quand vous tapez un destinataire. L'accès en écriture que comprend <code>contacts</code> est réservé aux contacts que vous créerez ou modifierez vous-même dans l'application (fonction à venir ; aujourd'hui l'application ne modifie rien). Les contacts sont gardés sur votre ordinateur, et effacés dès que vous déconnectez les contacts du compte.</li>
+<li>seulement si vous l'acceptez, compte par compte (en cochant les cases de l'agenda sur la page de Google, quand vous ajoutez le compte ou quand vous le connectez dans la page Agenda) : la lecture de vos agendas et de leurs événements (<code>calendar.readonly</code>), pour les afficher, et l'accès à vos événements (<code>calendar.events</code>), réservé aux événements que vous créerez ou modifierez vous-même dans l'application (fonction à venir ; aujourd'hui l'application ne modifie rien). Les événements sont gardés sur votre ordinateur, et effacés dès que vous déconnectez l'agenda du compte.</li>
 </ul>
 <p>Ces données servent uniquement à faire fonctionner la messagerie que vous voyez à l'écran. Elles ne sont ni vendues, ni transmises à des tiers, ni utilisées pour de la publicité, ni utilisées pour entraîner des modèles d'intelligence artificielle. Aucune personne autre que vous ne les lit.</p>
 <p>L'utilisation par myMailClient des informations reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles de Google sur les données utilisateur des services d'API</a>, y compris les exigences d'utilisation limitée.</p>
 
 <h2>Où sont vos données</h2>
-<p>Sur votre ordinateur, dans le dossier de données de l'application, et sur les serveurs de votre messagerie. Les échanges avec ces serveurs sont toujours chiffrés. L'application ne contient ni mesure d'audience ni publicité.</p>
+<p>Sur votre ordinateur, dans le dossier de données de l'application, et sur les serveurs de votre messagerie. Les échanges avec ces serveurs sont toujours chiffrés. L'application ne contient ni publicité ni suivi de ce que vous faites.</p>
+
+<h2>Statistiques anonymes</h2>
+<p>Pour savoir combien de fois l'application est installée et mise à jour, elle envoie à son auteur <strong>un seul message anonyme</strong> au premier lancement qui suit une installation ou une mise à jour : le nom de l'application, sa version, le système (Windows ou Android) et « installation » ou « mise à jour ». Ce message ne contient aucun identifiant, aucun nom, aucune adresse e-mail ni rien de vos messages. Seuls des totaux par jour sont gardés (hébergés chez Cloudflare) ; l'adresse IP de l'appareil n'est pas enregistrée. Vous pouvez le désactiver : Réglages › À propos › Statistiques anonymes.</p>
 
 <h2>Supprimer vos données</h2>
 <ul>
-<li>Supprimer un compte dans l'application efface de votre ordinateur ses messages et ses moyens de connexion.</li>
+<li>Supprimer un compte dans l'application efface de votre ordinateur ses messages, ses agendas et ses moyens de connexion.</li>
 <li>Pour retirer l'accès accordé à l'application sur un compte Google : <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 </ul>
 
@@ -47,7 +51,7 @@
 <hr>
 
 <h1 id="en">Privacy policy</h1>
-<p class="lead">Last updated: 16 November 2026.</p>
+<p class="lead">Last updated: 16 December 2026 (anonymous statistics).</p>
 
 <h2>Summary</h2>
 <p>myMailClient is an application installed on your computer. It talks directly to your mail provider's servers. The author of the application runs no server that receives your data and cannot see your emails, addresses or passwords.</p>
@@ -64,17 +68,21 @@
 <ul>
 <li>access to your Gmail messages (<code>https://mail.google.com/</code>), to read, organise, delete and send email at your request;</li>
 <li>your email address and name (<code>userinfo.email</code>, <code>userinfo.profile</code>), to identify the account you add;</li>
-<li>only if you ask for it in the settings: read access to your contacts (<code>contacts.readonly</code>, <code>contacts.other.readonly</code>), to suggest their names and addresses when you type a recipient. The application does not modify your contacts. They are stored on your computer, and deleted as soon as you choose to stop using them.</li>
+<li>only if you accept it, account by account (by ticking the contacts boxes on Google's page, when you add the account or when you connect it in the Contacts page): read access to your contacts and to the “other contacts” Google remembers (<code>contacts</code>, <code>contacts.other.readonly</code>), to display them in the Contacts page and suggest their names and addresses when you type a recipient. The write access included in <code>contacts</code> is limited to contacts you will create or change yourself in the application (upcoming feature; today the application changes nothing). Contacts are stored on your computer, and deleted as soon as you disconnect the account's contacts.</li>
+<li>only if you accept it, account by account (by ticking the calendar boxes on Google's page, when you add the account or when you connect it in the Calendar page): read access to your calendars and their events (<code>calendar.readonly</code>), to display them, and access to your events (<code>calendar.events</code>), limited to events you will create or change yourself in the application (upcoming feature; today the application changes nothing). Events are stored on your computer, and deleted as soon as you disconnect the account's calendar.</li>
 </ul>
 <p>This data is used only to provide the mail features you see on screen. It is not sold, not transferred to third parties, not used for advertising, and not used to train artificial intelligence models. No one other than you reads it.</p>
 <p>myMailClient's use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h2>Where your data is</h2>
-<p>On your computer, in the application's data folder, and on your mail provider's servers. Connections to these servers are always encrypted. The application contains no analytics and no advertising.</p>
+<p>On your computer, in the application's data folder, and on your mail provider's servers. Connections to these servers are always encrypted. The application contains no advertising and does not track what you do.</p>
+
+<h2>Anonymous statistics</h2>
+<p>To know how many times the application is installed and updated, it sends its author <strong>a single anonymous message</strong> at the first launch after an installation or an update: the application name, its version, the system (Windows or Android) and “installation” or “update”. This message contains no identifier, no name, no email address and nothing from your messages. Only daily totals are kept (hosted by Cloudflare); the device's IP address is not recorded. You can turn it off: Settings › About › Anonymous statistics.</p>
 
 <h2>Deleting your data</h2>
 <ul>
-<li>Removing an account in the application deletes its messages and credentials from your computer.</li>
+<li>Removing an account in the application deletes its messages, calendars and credentials from your computer.</li>
 <li>To revoke the access granted to the application on a Google account: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
 </ul>
 
